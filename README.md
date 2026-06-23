@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋 I`m Stefan (scharez) </h1>
+<h1 align="left">Hi 👋 I`m Stefan </h1>
 <h3 align="left">Fullstack Developer </h3>
 
 ### 🔗 Links :
