@@ -1,15 +1,18 @@
-<h1 align="left">Hi 👋 I`m Stefan </h1>
-<h3 align="left">Fullstack Developer </h3>
+# Hey, I’m Stefan 👋
 
-### 🔗 Links :
+**Full-stack developer · CEO of Tefware e.U.**
 
-- 🖥️ WEB | [tefware.at](https://tefware.at)
+[🌐 tefware.at](https://tefware.at) · [✉️ Email me](mailto:stefan.scharinger@tefware.at)
 
-### 👨‍💻 Projects : 
+## What I build
 
-- 🚒 Alarme | [alarme.tefware.at](https://alarme.tefware.at)
-- 🚑 RK-Dienstanalyse | [rk-dienstauswertung.tefware.at](https://rk-dienstauswertung.tefware.at)
+### Web apps
 
-### 📫 Contact :
+- 🚒 **[Alarme](https://alarme.tefware.at)** — Fire service alerts
+- 🚑 **[RK-Dienstanalyse](https://rk-dienstauswertung.tefware.at)** — Red Cross shift analysis
 
-- ✍️ [stefan.scharinger@tefware.at](mailto:stefan.scharinger@tefware.at)
+### Open source
+
+- 🥚 **[Directus Egg](https://github.com/scharez/ptero-directus-egg)** — Run Directus on Pterodactyl
+- 🧰 **[Utility Egg](https://github.com/scharez/ptero-utility-egg)** — Utility egg for Pterodactyl
+- 🔗 **[YOURLS Link Preview](https://github.com/scharez/yourls-link-preview)** — Link previews for YOURLS
